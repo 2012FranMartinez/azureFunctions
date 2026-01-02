@@ -1,0 +1,13 @@
+{
+  "allowed_emails": [
+    "tu-email@outlook.com",
+    "compañero@gmail.com"
+  ],
+  "description": "Lista de emails permitidos para acceder a la API",
+  "instrucciones": [
+    "1. Copia este archivo como 'allowed_emails.json'",
+    "2. Reemplaza los emails de ejemplo con los emails reales",
+    "3. El archivo 'allowed_emails.json' está en .gitignore por seguridad",
+    "4. En Azure, configura la variable de entorno ALLOWED_EMAILS con los emails separados por comas"
+  ]
+}

@@ -1,0 +1,18 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+# Azure Functions Core
+azure-functions
+
+# LLM y validación
+groq
+pydantic
+
+# Microsoft Graph API
+msgraph-core>=1.0.0
+azure-identity>=1.15.0
+
+# Procesamiento de CVs
+PyPDF2>=3.0.0
+python-docx>=1.1.0

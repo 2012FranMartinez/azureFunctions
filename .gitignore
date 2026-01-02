@@ -1,0 +1,30 @@
+# Archivos sensibles - NO subir a GitHub
+local.settings.json
+no_subir/
+allowed_emails.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Azure Functions
+.python_packages/
+bin/
+obj/
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Entornos de desarrollo
+.env
+.vscode/
+.claude/
